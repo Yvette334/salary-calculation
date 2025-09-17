@@ -17,5 +17,6 @@ abstract class Employee {
         Programmer p1 = new Programmer("Igihozo", 20, 5);
         p1.displayInfo();
         System.out.println("Salary: " + p1.calculateSalary());
+
     }
 }
