@@ -14,7 +14,7 @@ abstract class Employee {
         Manager m1 = new Manager("Diane", 50000, 1000);
         m1.displayInfo();
         System.out.println("Manager Salary: " + m1.calculateSalary());
-        Programmer p1 = new Programmer("Igihozo", 20, 5);
+        Programmer p1 = new Programmer("Igihozo", 19, 5);
         p1.displayInfo();
         System.out.println("Salary: " + p1.calculateSalary());
 
